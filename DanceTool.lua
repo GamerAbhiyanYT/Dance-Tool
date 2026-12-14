@@ -5,6 +5,10 @@
 
 	Copyright (c) 2026 GamerAbhiyan
 
+	Contributors:
+	  - GamerAbhiyan: author, testing, and direction
+	  - Claude (AI assistant by Anthropic): co-developed the code and documentation
+
 	Based on Uhhhhhh Reanimator by STEVETHEREALONE
 	(https://github.com/STEVE-916-create/Uhhhhhh)
 	Copyright (c) 2025 STEVETHEREALONE

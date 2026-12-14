@@ -55,6 +55,11 @@ You can add your own emotes to `EMOTES`, or your own uploaded animations to `FE_
   Emotes that fail to load in a game are removed automatically.
 - Use at your own risk. Running scripts in Roblox games may violate the Roblox Terms of Use or a game's rules.
 
+## Contributors
+
+- **GamerAbhiyan**: author, testing, and direction.
+- **Claude** (AI assistant by Anthropic): co-developed the code and documentation.
+
 ## Credits and license
 
 - Dance animations, timing data, the `.anim` format and the songs come from
